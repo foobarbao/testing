@@ -2,6 +2,10 @@
 
 Application web pour aider les enfants de 6 à 10 ans à comprendre la retenue dans l'addition. Chaque calcul se regarde étape par étape, avec six visuels animés qui montrent le même moment clé : **10 unités deviennent 1 dizaine** (et 10 dizaines deviennent 1 centaine).
 
+## À propos
+
+La retenue est souvent apprise comme une règle à retenir (« je pose 5 et je retiens 1 ») sans que l'enfant voie ce qu'elle signifie. Cette appli montre le geste derrière la règle : l'enfant regroupe lui-même 10 unités en 1 dizaine, avec des objets qu'il connaît (bâtonnets, pièces, perles, règle, compteur). Elle fonctionne dans le navigateur, hors ligne une fois installée, sans compte ni envoi de données.
+
 ## Lancer l'appli
 
 ```bash
