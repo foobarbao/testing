@@ -2,6 +2,10 @@
 
 Application web pour aider les enfants de 6 à 10 ans à comprendre la retenue dans l'addition. Chaque calcul se regarde étape par étape, avec six visuels animés qui montrent le même moment clé : **10 unités deviennent 1 dizaine** (et 10 dizaines deviennent 1 centaine).
 
+## À propos
+
+La retenue est une petite application web, sans compte ni serveur, pensée pour les parents, les enseignants et les enfants. Elle fonctionne sur ordinateur, tablette et téléphone, même hors ligne une fois installée. Toutes les données (étoiles, profils, photos, scores) restent sur l'appareil.
+
 ## Lancer l'appli
 
 ```bash
