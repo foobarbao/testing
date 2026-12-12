@@ -1,0 +1,41 @@
+{
+  "schema": "unlimiter.report/v1",
+  "repo": "testing",
+  "date": "2026-12-12T17:22:00Z",
+  "tache": "fiche-style",
+  "titre": "Fiche de style et catalogue de contenus de « La retenue »",
+  "branche": "unlimiter/34-lis-et-respecte-le-claude-md-du-d-p-t-ag",
+  "base": "ccr-20769f18-fnfx4g",
+  "statut": "termine",
+  "resume": "Fiche de style illustrée, style.json, catalogue content.json et trois SVG d'ambiance créés dans .unlimiter/style/, d'après src/styles.css, src/components, src/screens, index.html, vite.config.ts et README.md.",
+  "fichiers_crees": [
+    ".unlimiter/style/STYLE.md",
+    ".unlimiter/style/style.json",
+    ".unlimiter/style/content.json",
+    ".unlimiter/style/images/fond.svg",
+    ".unlimiter/style/images/motif.svg",
+    ".unlimiter/style/images/hero.svg"
+  ],
+  "fichiers_modifies": [],
+  "chiffres": {
+    "elements_catalogues": 48,
+    "sections": 9,
+    "images_referencees": 7,
+    "images_existantes_reutilisees": 4,
+    "svg_crees": 3,
+    "tests_lances": null,
+    "tests_reussis": null,
+    "duree_minutes": null,
+    "cout_tokens": null
+  },
+  "manques": [
+    "Pas de CLAUDE.md dans le dépôt (ni sur ccr-20769f18-fnfx4g).",
+    "Aucune capture d'écran ni illustration bitmap de l'app : image null pour les éléments du catalogue, sauf la grenouille (hero.svg créé pour la fiche).",
+    "Aucune référence d'inspiration déclarée par l'auteur.",
+    "Profils réels absents : stockés dans le localStorage de l'appareil.",
+    "Dates du catalogue = date d'ajout du fichier source dans git (2026-11-07), pas une date de publication.",
+    "Schéma unlimiter.report/v1 introuvable dans le dépôt : structure de ce rapport déduite."
+  ],
+  "index_mis_a_jour": false,
+  "pull_request": null
+}
