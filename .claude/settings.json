@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "MultiEdit",
+      "NotebookEdit",
+      "Glob",
+      "Grep",
+      "Agent",
+      "Skill",
+      "TodoWrite"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push * --force*)",
+      "Bash(git push -f)",
+      "Bash(git push -f *)",
+      "Bash(git push * -f)",
+      "Bash(git push * -f *)",
+      "Bash(git push * +*)",
+      "Bash(git push * --delete *ccr-20769f18-fnfx4g*)",
+      "Bash(git push * -d *ccr-20769f18-fnfx4g*)",
+      "Bash(git push *:ccr-20769f18-fnfx4g*)",
+      "Bash(git push *:refs/heads/ccr-20769f18-fnfx4g*)",
+      "Bash(git branch -d *ccr-20769f18-fnfx4g*)",
+      "Bash(git branch -D *ccr-20769f18-fnfx4g*)",
+      "Bash(git branch --delete *ccr-20769f18-fnfx4g*)",
+      "Bash(git update-ref -d *ccr-20769f18-fnfx4g*)"
+    ]
+  }
+}
