@@ -93,3 +93,5 @@ Le moteur (`src/engine/steps.ts`) transforme un calcul en une liste d'étapes : 
 ### Ajouter la soustraction
 
 Le type `Op` prévoit déjà `'sub'`. Il reste à écrire `buildSubtraction` dans `steps.ts` avec une étape « emprunt » (1 dizaine qu'on casse en 10 unités), puis à jouer les mêmes animations à l'envers dans chaque visuel : le fagot se défait, le billet est changé en pièces, la roue recule de 0 à 9.
+
+Hello from The Unlimiter
