@@ -1,0 +1,492 @@
+{
+  "schema": "unlimiter.content/v1",
+  "repo": "testing",
+  "sections": [
+    {
+      "titre": "Exercices d'addition (niveaux)",
+      "type": "pages",
+      "elements": [
+        {
+          "titre": "Niveau 1 — Unités + unités",
+          "resume": "Additions de deux nombres à un chiffre dont la somme dépasse 9 (exemple : 7 + 5). 5 étoiles à gagner.",
+          "chemin": "src/engine/levels.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Niveau 2 — Dizaines + unités",
+          "resume": "Un nombre à deux chiffres plus un chiffre, avec retenue sur les unités (exemple : 38 + 6).",
+          "chemin": "src/engine/levels.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Niveau 3 — Dizaines + dizaines",
+          "resume": "Deux nombres à deux chiffres avec retenue, somme jusqu'à 99 (exemple : 47 + 28).",
+          "chemin": "src/engine/levels.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Niveau 4 — Avec des centaines",
+          "resume": "Une ou deux retenues, résultat jusqu'à 999 (exemple : 286 + 147).",
+          "chemin": "src/engine/levels.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Mon calcul",
+          "resume": "L'enfant recopie une addition de ses devoirs (résultat jusqu'à 999) et la travaille avec tous les visuels.",
+          "chemin": "src/screens/CalcEntry.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Construis le nombre",
+          "resume": "Un nombre s'affiche ; l'enfant le représente avec bâtonnets, monnaie, boulier, règle ou compteur, en faisant des fagots.",
+          "chemin": "src/screens/Build.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Soustraction",
+          "resume": "Annoncée « Bientôt » sur l'accueil ; le moteur prévoit le type 'sub' mais buildSubtraction n'est pas écrit.",
+          "chemin": "src/screens/Home.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "bientôt",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Visuels animés",
+      "type": "fiches",
+      "elements": [
+        {
+          "titre": "Bâtonnets",
+          "resume": "Les 10 bâtonnets verts se serrent, un élastique orange les attache, ils deviennent un fagot bleu qui glisse chez les dizaines.",
+          "chemin": "src/visuals/Sticks.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Addition posée",
+          "resume": "Le chiffre des unités s'écrit en bas et le 1 de retenue s'envole en haut de la colonne suivante.",
+          "chemin": "src/visuals/Posee.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Règle",
+          "resume": "La grenouille fait des bonds de 1 ; en franchissant une barre rouge, « +1 dizaine ! » s'affiche. Règle à faire glisser et à zoomer.",
+          "chemin": "src/visuals/Ruler.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Compteur",
+          "resume": "Gros chiffres façon compteur kilométrique : quand les unités passent de 9 à 0, les dizaines avancent avec un « clic ».",
+          "chemin": "src/visuals/Counter.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Boulier",
+          "resume": "Les 10 perles du bas sont entourées, disparaissent, et une perle apparaît sur la tige de gauche.",
+          "chemin": "src/visuals/Abacus.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Monnaie",
+          "resume": "10 pièces de 1 € vont à la banque et reviennent en un billet de 10 € (puis 10 billets de 10 € en un billet de 100 €).",
+          "chemin": "src/visuals/Money.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Façons de répondre",
+      "type": "autre",
+      "elements": [
+        {
+          "titre": "Clavier",
+          "resume": "L'enfant tape le résultat sur un pavé numérique.",
+          "chemin": "src/components/Keypad.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Je pose",
+          "resume": "Il glisse ou touche des chiffres dans les cases de l'addition posée, retenue comprise.",
+          "chemin": "src/play/PoseeAnswer.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Je manipule",
+          "resume": "Il ajoute le second nombre en faisant glisser fagots, billets ou perles depuis la réserve, puis regroupe 10 éléments.",
+          "chemin": "src/play/CountsBoard.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Je choisis",
+          "resume": "Trois réponses, dont des erreurs courantes (retenue oubliée, somme écrite en entier).",
+          "chemin": "src/play/ChoiceAnswer.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Montre-moi",
+          "resume": "Mode guidé : l'enfant fait chaque geste, la voix explique ; une main montre le geste après 7 s d'hésitation.",
+          "chemin": "src/visuals/Gesture.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Jeu « Fais 10 ! »",
+      "type": "jeux",
+      "elements": [
+        {
+          "titre": "Boîte de 10",
+          "resume": "« 7 + ? = 10 » : l'enfant choisit une bulle ou remplit la boîte ; les jetons ajoutés sont orange et numérotés, « +3 » s'affiche.",
+          "chemin": "src/ten/TenFrame.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Grenouille",
+          "resume": "Même question sur une règle de 10 graduations ; chaque appui fait un bond numéroté et « +3 » suit la grenouille.",
+          "chemin": "src/ten/FrogRuler.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Amoureux de 10",
+          "resume": "Toucher deux bulles qui font 10 : 3 plateaux de 4 paires.",
+          "chemin": "src/screens/Ten.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Niveau « 47 + ? = 50 »",
+          "resume": "Compléments à la dizaine suivante, et paires qui font 100.",
+          "chemin": "src/engine/tens.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Concours des amoureux de 10",
+      "type": "jeux",
+      "elements": [
+        {
+          "titre": "60 secondes",
+          "resume": "8 paires (16 grosses bulles) par écran, un maximum de paires en 60 s ; un nouvel écran arrive quand le précédent est vidé.",
+          "chemin": "src/screens/Contest.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Course",
+          "resume": "Trouver 10, 20 ou 40 paires le plus vite possible.",
+          "chemin": "src/screens/Contest.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "À deux",
+          "resume": "Duel en 1, 2 ou 3 manches de 30 s chacun ; on se passe le téléphone, couronne au gagnant, « Égalité ! » ou « Revanche ».",
+          "chemin": "src/screens/Duel.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Tableau d'honneur et podium",
+          "resume": "Classement des joueurs avec leurs photos, compte à rebours 3-2-1.",
+          "chemin": "src/screens/Contest.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Récompenses",
+      "type": "fiches",
+      "elements": [
+        {
+          "titre": "Étoiles",
+          "resume": "Une étoile par bonne réponse, cinq par niveau, gardées dans le navigateur.",
+          "chemin": "src/components/Icons.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Médailles bronze, argent, or, diamant",
+          "resume": "En 60 s : 6, 12, 18 ou 25 paires ; en course : selon les secondes par paire (8 / 5 / 3,5 / 2,5 s).",
+          "chemin": "src/components/Rewards.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Couronne",
+          "resume": "Pour un record ou la première place, et pour le gagnant d'un duel.",
+          "chemin": "src/components/Rewards.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Premier concours »",
+          "resume": "Jouer un concours.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « 10 en 60 s »",
+          "resume": "10 paires en 60 secondes.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « 20 en 60 s »",
+          "resume": "20 paires en 60 secondes.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « 30 en 60 s »",
+          "resume": "30 paires en 60 secondes.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Sans faute »",
+          "resume": "10 paires ou plus sans erreur.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Éclair »",
+          "resume": "10 paires en moins de 30 secondes.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Médaille d'or »",
+          "resume": "Gagner une médaille d'or.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Amoureux de 100 »",
+          "resume": "Un concours au niveau 100.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Marathon »",
+          "resume": "Jouer 10 concours.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Trophée « Duel gagné »",
+          "resume": "Gagner un duel à deux.",
+          "chemin": "src/lib/profiles.ts",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Profils et joueurs",
+      "type": "ecrans",
+      "elements": [
+        {
+          "titre": "Qui joue ?",
+          "resume": "Liste des joueurs : prénom, une des 8 couleurs, photo ; ajout d'un « Nouveau joueur ».",
+          "chemin": "src/screens/Players.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Photomaton",
+          "resume": "Photo prise en direct : caméra, compte à rebours 3-2-1, flash ; repli sur l'appareil photo du téléphone.",
+          "chemin": "src/components/Photobooth.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Page de profil",
+          "resume": "Mes records, Mes trophées, Derniers concours.",
+          "chemin": "src/screens/Profile.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Passe le téléphone à…",
+          "resume": "Grand écran avec la photo du joueur suivant, annoncé par la voix ; il touche sa photo ou « C'est moi ! ».",
+          "chemin": "src/components/Handoff.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Personnage",
+      "type": "personnages",
+      "elements": [
+        {
+          "titre": "La grenouille",
+          "resume": "Mascotte verte (couleur des unités) aux joues roses, en tête de l'accueil ; elle bondit sur la règle et dans « Fais 10 ! ».",
+          "chemin": "src/components/Icons.tsx",
+          "image": ".unlimiter/style/images/hero.svg",
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Écrans de l'app",
+      "type": "ecrans",
+      "elements": [
+        {
+          "titre": "Accueil",
+          "resume": "Titre « La retenue », grenouille, puce « Qui joue ? » et cartes Addition, Mon calcul, Fais 10 !, Construis le nombre, Soustraction.",
+          "chemin": "src/screens/Home.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Choisis ton niveau",
+          "resume": "Liste des 4 niveaux avec leurs étoiles.",
+          "chemin": "src/screens/Levels.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Choisis ton visuel",
+          "resume": "Grille des 6 visuels, bouton « C'est parti ! ».",
+          "chemin": "src/screens/Picker.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        },
+        {
+          "titre": "Exercice",
+          "resume": "Un visuel à l'écran, onglets de réponse, boutons Aide, Montre-moi, Valider, Suivant.",
+          "chemin": "src/screens/Exercise.tsx",
+          "image": null,
+          "date": "2026-11-07",
+          "statut": "disponible",
+          "langue": "fr"
+        }
+      ]
+    }
+  ]
+}
