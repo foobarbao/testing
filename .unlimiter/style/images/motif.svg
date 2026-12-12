@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <!-- Motif répétable « La retenue » : signes +, jetons de la boîte de 10, bâtonnets et étoile, sur --bg. -->
+  <rect width="160" height="160" fill="#F4F7FC"/>
+  <g opacity="0.22">
+    <!-- + bleu (dizaines) -->
+    <rect x="18" y="30" width="28" height="8" rx="4" fill="#2B74D9"/>
+    <rect x="28" y="20" width="8" height="28" rx="4" fill="#2B74D9"/>
+    <!-- jetons : 3 verts + 2 orange (compléments à 10) -->
+    <circle cx="96" cy="30" r="7" fill="#23995A"/>
+    <circle cx="114" cy="30" r="7" fill="#23995A"/>
+    <circle cx="132" cy="30" r="7" fill="#23995A"/>
+    <circle cx="105" cy="48" r="7" fill="#EE7A12"/>
+    <circle cx="123" cy="48" r="7" fill="#EE7A12"/>
+    <!-- bâtonnets verts -->
+    <rect x="22" y="100" width="6" height="34" rx="3" fill="#23995A"/>
+    <rect x="34" y="100" width="6" height="34" rx="3" fill="#23995A"/>
+    <rect x="46" y="100" width="6" height="34" rx="3" fill="#23995A"/>
+    <!-- perle violette -->
+    <circle cx="80" cy="80" r="8" fill="#8A4FD8"/>
+    <!-- étoile -->
+    <path d="M120 98l5 10 11 1.5-8 7.5 2 11-10-5.5-10 5.5 2-11-8-7.5 11-1.5z" fill="#F5BE2E"/>
+  </g>
+</svg>
