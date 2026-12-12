@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Fond de page « La retenue » : --bg #F4F7FC, formes douces aux 4 couleurs du code (unités, dizaines, centaines, retenue). -->
+  <rect width="1440" height="900" fill="#F4F7FC"/>
+  <g opacity="0.55">
+    <circle cx="120" cy="110" r="190" fill="#DEEAFB"/>
+    <circle cx="1350" cy="160" r="160" fill="#DDF3E6"/>
+    <circle cx="1280" cy="820" r="220" fill="#EEE4FB"/>
+    <circle cx="180" cy="840" r="150" fill="#FDEBD8"/>
+  </g>
+  <!-- bâtonnets verts (unités) -->
+  <g fill="#23995A" opacity="0.18">
+    <rect x="260" y="380" width="14" height="70" rx="7"/>
+    <rect x="284" y="380" width="14" height="70" rx="7"/>
+    <rect x="308" y="380" width="14" height="70" rx="7"/>
+  </g>
+  <!-- fagot bleu (dizaine) avec élastique orange -->
+  <g opacity="0.2">
+    <rect x="1100" y="430" width="44" height="110" rx="6" fill="#2B74D9"/>
+    <rect x="1094" y="478" width="56" height="12" rx="6" fill="#EE7A12"/>
+  </g>
+  <!-- perles de boulier violettes (centaines) -->
+  <g fill="#8A4FD8" opacity="0.16">
+    <circle cx="720" cy="80" r="16"/>
+    <circle cx="756" cy="80" r="16"/>
+    <circle cx="792" cy="80" r="16"/>
+  </g>
+  <!-- étoiles -->
+  <g fill="#F5BE2E" opacity="0.35">
+    <path d="M520 760l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z"/>
+    <path d="M960 200l6 12 13 2-10 9 3 13-12-7-12 7 3-13-10-9 13-2z"/>
+  </g>
+  <!-- petit « 1 » de retenue -->
+  <text x="640" y="640" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="64" fill="#EE7A12" opacity="0.14">1</text>
+</svg>

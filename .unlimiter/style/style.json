@@ -1,0 +1,143 @@
+{
+  "schema": "unlimiter.style/v1",
+  "repo": "testing",
+  "nom_app": "La retenue",
+  "accroche": "Comprendre la retenue dans l'addition, avec des animations.",
+  "langue": "fr",
+  "ambiance": {
+    "mots_cles": [
+      "ludique",
+      "rassurant",
+      "coloré",
+      "manipulation",
+      "tactile",
+      "bienveillant",
+      "enfance 6-10 ans",
+      "clarté"
+    ],
+    "description": "Un cahier de calcul devenu jouet : fond bleu très pâle, grosses cartes arrondies posées sur une ombre plate, et un code couleur constant (unités vertes, dizaines bleues, centaines violettes, retenue orange) qui fait voir le moment où 10 unités deviennent 1 dizaine. Une grenouille verte accompagne l'enfant ; étoiles, médailles et couronnes récompensent sans jamais punir.",
+    "ton": "Tutoiement, phrases très courtes et encourageantes, à l'impératif (« Choisis ton niveau », « Fais un fagot ! », « À toi ! ») ; l'erreur reçoit « Presque ! » et un indice, jamais un reproche."
+  },
+  "palette": {
+    "fond": "#F4F7FC",
+    "surface": "#FFFFFF",
+    "texte": "#1D2742",
+    "texte_secondaire": "#5A6583",
+    "accent": "#2B74D9",
+    "accent2": "#EE7A12",
+    "succes": "#23995A",
+    "alerte": "#E0444B"
+  },
+  "typo": {
+    "titres": {
+      "famille": "Fredoka",
+      "fallback": "'Trebuchet MS', system-ui, sans-serif",
+      "graisse": "600-700"
+    },
+    "texte": {
+      "famille": "Andika",
+      "fallback": "'Segoe UI', system-ui, sans-serif",
+      "graisse": "400 (700 pour l'emphase)"
+    }
+  },
+  "formes": {
+    "rayon_px": 18,
+    "bordures": "Pas de bordure sur les boutons et cartes ; bordures pointillées (dashed) pour les cases à remplir, pleines et colorées (bleu ou orange) quand elles sont actives. Rayons de 12 à 28 px, pastilles et bulles en 50 %.",
+    "ombres": "Ombre plate « marche » sans flou sous chaque élément : 0 3px 0 var(--line) ; 0 3px 0 #1A4F9E sous le bouton principal bleu ; 0 5px 0 sous les grandes cartes. À l'appui, l'élément descend de 2 px et l'ombre disparaît."
+  },
+  "motifs": {
+    "fond_image": ".unlimiter/style/images/fond.svg",
+    "texture": ".unlimiter/style/images/motif.svg",
+    "animations": [
+      "pulse : le bouton à toucher grossit de 6 % (1,2 s)",
+      "shake : la réponse fausse tremble de gauche à droite (0,4 s)",
+      "glow : les 10 éléments regroupés brillent d'orange",
+      "hop : la grenouille bondit",
+      "roll / bump : le chiffre du compteur tourne et saute",
+      "fall : pluie d'étoiles quand c'est juste",
+      "pop-in : bulles, trophées et photos apparaissent en rebond",
+      "rise : « +1 » vert qui monte et s'efface au concours",
+      "count : compte à rebours 3-2-1 géant",
+      "breathe / pass : la photo respire, le téléphone se balance (« Passe le téléphone »)",
+      "spin : rayons lents derrière la photo du vainqueur",
+      "durée de base --dur 600 ms, réglable (vitesse), coupée si prefers-reduced-motion"
+    ]
+  },
+  "logo": "public/icon.svg",
+  "images": [
+    {
+      "chemin": "public/icon.svg",
+      "role": "illustration",
+      "legende": "Icône de l'app : un + blanc sur carré bleu arrondi, 4 bâtonnets verts et un 1 de retenue dans un rond orange."
+    },
+    {
+      "chemin": "public/pwa-512.png",
+      "role": "illustration",
+      "legende": "Icône de l'app installée (PWA), 512 × 512."
+    },
+    {
+      "chemin": "public/pwa-192.png",
+      "role": "illustration",
+      "legende": "Icône de l'app installée (PWA), 192 × 192."
+    },
+    {
+      "chemin": "public/apple-touch-icon.png",
+      "role": "illustration",
+      "legende": "Icône d'écran d'accueil iPhone / iPad."
+    },
+    {
+      "chemin": ".unlimiter/style/images/hero.svg",
+      "role": "hero",
+      "legende": "Bannière d'entrée : la grenouille, « La retenue », 10 bâtonnets verts qui deviennent un fagot bleu et 47 + 28 = 75 avec le 1 orange."
+    },
+    {
+      "chemin": ".unlimiter/style/images/fond.svg",
+      "role": "texture",
+      "legende": "Fond de page : bleu pâle, taches douces aux quatre couleurs du code, bâtonnets, fagot, perles et étoiles en filigrane."
+    },
+    {
+      "chemin": ".unlimiter/style/images/motif.svg",
+      "role": "texture",
+      "legende": "Motif répétable 160 × 160 : +, jetons de la boîte de 10, bâtonnets, perle, étoile."
+    }
+  ],
+  "vocabulaire": {
+    "accueil": "La retenue",
+    "boutons": {
+      "commencer": "C'est parti !",
+      "aide_guidee": "Montre-moi",
+      "aide": "Aide",
+      "valider": "Valider",
+      "suivant": "Suivant",
+      "a_toi": "À toi !",
+      "rejouer": "Rejouer",
+      "revanche": "Revanche",
+      "joueur": "Qui joue ?",
+      "confirmer_joueur": "C'est moi !",
+      "ajouter_joueur": "Nouveau joueur",
+      "mon_calcul": "Mon calcul",
+      "jeu": "Fais 10 !",
+      "construire": "Construis le nombre",
+      "grouper": "Faire un fagot"
+    }
+  },
+  "css_variables": {
+    "--u-bg": "#F4F7FC",
+    "--u-surface": "#FFFFFF",
+    "--u-text": "#1D2742",
+    "--u-accent": "#2B74D9",
+    "--u-accent2": "#EE7A12",
+    "--u-muted": "#5A6583",
+    "--u-line": "#D5DDEA",
+    "--u-units": "#23995A",
+    "--u-tens": "#2B74D9",
+    "--u-hundreds": "#8A4FD8",
+    "--u-carry": "#EE7A12",
+    "--u-star": "#F5BE2E",
+    "--u-mark": "#E0444B",
+    "--u-radius": "18px",
+    "--u-shadow": "0 3px 0 #D5DDEA",
+    "--u-font-display": "'Fredoka', 'Trebuchet MS', system-ui, sans-serif",
+    "--u-font-body": "'Andika', 'Segoe UI', system-ui, sans-serif"
+  }
+}
