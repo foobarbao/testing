@@ -1,0 +1,50 @@
+{
+  "schema": "unlimiter.report/v1",
+  "repo": "testing",
+  "agent": "orchestrateur",
+  "date_debut": "2026-12-13T01:07:00+01:00",
+  "date_fin": "2026-12-13T01:15:00+01:00",
+  "declencheur": "alexis",
+  "consigne": "6 branches ahead of ccr-20769f18-fnfx4g (décision : Approved)",
+  "statut": "termine",
+  "resume": "Audit des 6 branches unlimiter/* en avance sur la branche par défaut. Quatre sont déjà intégrées par squash (#1, #2, #3, #8) ; trois variantes du README « À propos » (89, 90, 91) ont été remplacées par la version fusionnée (#4). Aucune ne reste à fusionner ; elles peuvent être supprimées.",
+  "actions": [
+    {
+      "type": "analyse",
+      "description": "13 : identique au contenu de #2 (aucune différence). 34 : identique à #3 (fiche de style). orchestrateur-fichiers : identique à #8. 89/90/91 : section « À propos » du README, seule la formulation diffère de #4 déjà fusionné.",
+      "fichiers": [
+        ".unlimiter/reports/2026-12-13_0110_audit-branches.json"
+      ]
+    }
+  ],
+  "agents_utilises": [],
+  "modeles": [
+    {
+      "modele": "claude-sonnet-5-5",
+      "tokens_entree": 66092,
+      "tokens_sortie": 2151,
+      "cout_usd": 0.0799888
+    }
+  ],
+  "cout_total_usd": 0.0799888,
+  "duree_minutes": null,
+  "tests": {
+    "resultat": "non_lance",
+    "details": "Audit seul, aucun code modifié."
+  },
+  "branche": "unlimiter/232-6-branches-ahead-of-ccr-20769f18-fnfx4g",
+  "pr": null,
+  "commits": [],
+  "pour_le_superintendant": {
+    "questions": [
+      "Supprimer les 6 branches unlimiter/* devenues inutiles ?"
+    ],
+    "blocages": [],
+    "decisions_alexis": [
+      "Approved : 6 branches ahead of ccr-20769f18-fnfx4g"
+    ]
+  },
+  "prochaines_actions": [
+    "Supprimer les 6 branches obsolètes sur GitHub (décision d'Alexis)."
+  ]
+}
